@@ -1,3 +1,4 @@
+# Entry program: writes the one-line entry.
 from pathlib import Path
 
 LINE = (
