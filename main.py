@@ -1,8 +1,8 @@
-# Entry program: writes the one-line entry.
+# Entry program: writes the router's one-line excuse.
 from pathlib import Path
 
 LINE = (
-    "I held 847 MB through your cousin's 3 a.m. game update; at 99% the microwave started and I chose the popcorn."
+    "99% delivered. The final 1% requires a Premium subscription. Thank you for understanding."
 )
 target = Path("/output/entry.txt")
 target.parent.mkdir(parents=True, exist_ok=True)
